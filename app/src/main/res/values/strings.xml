@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">NU_Ordering</string>
+
+
+    <string name="order_summary">Order Summary\n\nFood: %1$s\nPrice: ₱%2$d.00\nCustomer: %3$s</string>
+    <string name="share_order">NU ORDERING SYSTEM\n\nCustomer: %1$s\nOrder: %2$s\nPrice: ₱%3$d.00</string>
+    <string name="select_food_error">Please select your food first!</string>
+    <string name="share_order_title">Share Order</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
+
 </resources>
